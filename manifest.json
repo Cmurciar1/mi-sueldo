@@ -1,0 +1,1 @@
+{"name": "Mi Sueldo", "short_name": "Mi Sueldo", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#101416", "theme_color": "#111719", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}], "id": "./"}
